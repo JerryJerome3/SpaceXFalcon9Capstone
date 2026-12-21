@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" role="img" aria-labelledby="title desc">
+  <title id="title">Falcon 9 landing outcomes and model results</title>
+  <desc id="desc">In the 90-record IBM course snapshot, 0 of 5, 9 of 20 and 51 of 65 records were labeled successful across three eras. On 18 held-out rows, logistic regression and SVM scored 15 correct, KNN 14, and decision tree and majority-class baseline 12.</desc>
+  <style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.title{fill:#f8fafc;font-size:31px;font-weight:700}.section{fill:#f8fafc;font-size:22px;font-weight:700}.label{fill:#e5edf6;font-size:17px}.small{fill:#b9c9dd;font-size:15px}.metric{fill:#f8fafc;font-size:16px;font-weight:650}</style>
+  <rect width="760" height="640" rx="20" fill="#0c1728"/>
+  <text x="30" y="52" class="title">Falcon 9 landing outcomes</text>
+  <text x="31" y="81" class="small">IBM Data Science capstone  /  historical course snapshot</text>
+  <rect x="24" y="101" width="712" height="205" rx="14" fill="#17263b"/>
+  <text x="44" y="136" class="section">Share labeled successful by period</text>
+  <text x="44" y="161" class="small">2010–2020 · n = 90 · IBM-provided labels</text>
+  <text x="44" y="193" class="label">2010–13</text><rect x="174" y="179" width="410" height="14" rx="7" fill="#2c405a"/><text x="605" y="193" class="metric">0% · 0/5</text>
+  <text x="44" y="233" class="label">2014–16</text><rect x="174" y="219" width="410" height="14" rx="7" fill="#2c405a"/><rect x="174" y="219" width="184.50" height="14" rx="7" fill="#51dbc7"/><text x="605" y="233" class="metric">45% · 9/20</text>
+  <text x="44" y="273" class="label">2017–20</text><rect x="174" y="259" width="410" height="14" rx="7" fill="#2c405a"/><rect x="174" y="259" width="321.69" height="14" rx="7" fill="#51dbc7"/><text x="605" y="273" class="metric">78% · 51/65</text>
+  <rect x="24" y="324" width="712" height="264" rx="14" fill="#17263b"/>
+  <text x="44" y="360" class="section">Held-out accuracy</text>
+  <text x="44" y="385" class="small">One stratified test split · n = 18</text>
+  <text x="44" y="417" class="label">Logistic regression</text><rect x="258" y="403" width="325" height="14" rx="7" fill="#2c405a"/><rect x="258" y="403" width="270.83" height="14" rx="7" fill="#51dbc7"/><text x="605" y="417" class="metric">83% · 15/18</text>
+  <text x="44" y="452" class="label">Support vector machine</text><rect x="258" y="438" width="325" height="14" rx="7" fill="#2c405a"/><rect x="258" y="438" width="270.83" height="14" rx="7" fill="#51dbc7"/><text x="605" y="452" class="metric">83% · 15/18</text>
+  <text x="44" y="487" class="label">K-nearest neighbors</text><rect x="258" y="473" width="325" height="14" rx="7" fill="#2c405a"/><rect x="258" y="473" width="252.78" height="14" rx="7" fill="#51dbc7"/><text x="605" y="487" class="metric">78% · 14/18</text>
+  <text x="44" y="522" class="label">Decision tree</text><rect x="258" y="508" width="325" height="14" rx="7" fill="#2c405a"/><rect x="258" y="508" width="216.67" height="14" rx="7" fill="#51dbc7"/><text x="605" y="522" class="metric">67% · 12/18</text>
+  <text x="44" y="557" class="label">Majority-class baseline</text><rect x="258" y="543" width="325" height="14" rx="7" fill="#2c405a"/><rect x="258" y="543" width="216.67" height="14" rx="7" fill="#9db0c7"/><text x="605" y="557" class="metric">67% · 12/18</text>
+  <text x="31" y="619" class="small">Historical associations only; one test prediction changes accuracy by 5.6 points.</text>
+</svg>
