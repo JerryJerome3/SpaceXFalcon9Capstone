@@ -1,0 +1,13 @@
+# Model replay versions and notebook plotting dependencies
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Notebook UI and source / mapping labs
+notebook>=7,<8
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+folium>=0.14,<1
+wget==3.2
